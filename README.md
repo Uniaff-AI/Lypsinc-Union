@@ -168,3 +168,21 @@ LatentSync/
 ---
 
 **⚠️ Внимание:** Для работы требуются мощные GPU. Рекомендуется RTX 4090 или лучше.
+
+## Large Files Download
+
+Due to GitHub's file size limitations, the following large files need to be downloaded separately:
+
+### Model Files
+- `checkpoints/latentsync_unet.pt` - Main LatentSync UNet model
+- `checkpoints/auxiliary/models/buffalo_l.zip` - Buffalo L face recognition model (275MB)
+- `checkpoints/auxiliary/models/buffalo_l/1k3d68.onnx` - 3D face model
+- `checkpoints/auxiliary/models/buffalo_l/w600k_r50.onnx` - Face recognition model
+
+### Installation Files
+- `miniconda.sh` - Miniconda installer (152MB)
+
+**Note**: These files should be placed in their respective directories as shown in the project structure. The application will not function without these model files.
+
+Download links and instructions will be provided separately or you can obtain them from the original LatentSync repository.
+
