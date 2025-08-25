@@ -45,3 +45,10 @@ build/
 # Логи и debug файлы
 debug/
 logs/
+
+# Large model files (>100MB) - download separately
+checkpoints/latentsync_unet.pt
+checkpoints/auxiliary/models/buffalo_l/1k3d68.onnx
+checkpoints/auxiliary/models/buffalo_l/w600k_r50.onnx
+checkpoints/auxiliary/models/buffalo_l.zip
+miniconda.sh
