@@ -1,52 +1,47 @@
-# PyCharm files
-.idea/
-
-# macOS dir files
-.DS_Store
-
-# VS Code configuration dir
-.vscode/
-
-# Jupyter Notebook cache files
-.ipynb_checkpoints/
-*.ipynb
-
-# Python cache files
-__pycache__/
-
-# folders
-wandb/
-*debug*
-/debug
-/output
-/validation
-/test
-/models/
-/venv/
-/detect_results/
-/temp
-
-# checkpoint files
-*.safetensors
-*.ckpt
-*.pt
-
-# data files
-*.mp4
-*.avi
-*.wav
-*.png
-*.jpg
-*.jpeg
-*.csv
-*.pdf
-
-# log files
+# Временные файлы
 *.log
+*.tmp
+*.temp
+nohup.out
+flask_app.log
 
-!/latentsync/utils/mask*.png
-/checkpoints/
-!/assets/*
-!/docs/*
-!/internal/*.png
-.cog/
+# Виртуальные окружения
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Загруженные файлы пользователей
+uploads/
+outputs/
+temp/
+
+# Кэш моделей  
+.cache/
+.gradio/
+
+# Большие файлы моделей (будут храниться через Git LFS)
+*.pt
+*.onnx
+*.pth
+*.safetensors
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Conda/pip
+*.egg-info/
+dist/
+build/
+
+# Логи и debug файлы
+debug/
+logs/
